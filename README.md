@@ -128,7 +128,8 @@ void loop() {
 
 ## Output:
 
-<img width="849" height="578" alt="image" src="https://github.com/user-attachments/assets/b2d695c6-b3ab-4dd2-a0ba-8d05ab0dde71" />
+<img width="849" height="578" alt="image" src="https://github.com/user-attachments/assets/86738f9f-0e71-4d95-830d-28a36d29636c" />
+
 
 
 ## Result
